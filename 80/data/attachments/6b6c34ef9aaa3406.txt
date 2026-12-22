@@ -1,0 +1,2 @@
+2026-12-22 15:43:52 - DatabaseHelper - INFO - 数据库连接已建立
+2026-12-22 15:43:52 - DatabaseHelper - INFO - 数据库连接已关闭
