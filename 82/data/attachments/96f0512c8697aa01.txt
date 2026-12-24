@@ -1,0 +1,2 @@
+2026-12-24 15:35:38 - DatabaseHelper - INFO - 数据库连接已建立
+2026-12-24 15:35:38 - DatabaseHelper - ERROR - 更新失败: db down
