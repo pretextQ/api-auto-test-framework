@@ -1,0 +1,2 @@
+2026-12-30 16:07:56 - UserApi - INFO - [GET] http://127.0.0.1:8000/api/products/1001
+2026-12-30 16:07:56 - UserApi - INFO - 响应状态码: 200
