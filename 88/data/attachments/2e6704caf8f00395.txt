@@ -1,0 +1,2 @@
+2027-01-01 16:31:20 - ConfigManager - WARNING - 环境变量 TEST_PASSWORD 未设置且无默认值
+2027-01-01 16:31:20 - ConfigManager - INFO - 已加载环境配置: test
